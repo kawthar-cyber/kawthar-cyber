@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi, I'm Kawthar Sayed Ali 👋
 
-<!--
-**kawthar-cyber/kawthar-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Cybersecurity Student | Bahrain Polytechnic
 
-Here are some ideas to get you started:
+Cybersecurity student with hands-on experience in academic security projects and practical lab environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in building secure systems, analysing cyber threats, and developing practical security solutions.
+
+## 🔐 Areas of Interest
+- Security Operations (SOC)
+- Network Security
+- Cloud Security
+- Threat Intelligence
+- Ethical Hacking
+- Digital Forensics
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, Scapy
+
+**Security Tools:** Wazuh, Suricata, Wireshark, Nmap, Metasploit, Kali Linux
+
+**Cloud:** AWS, VPC, S3, CloudTrail, CloudWatch, Athena
+
+**Machine Learning:** XGBoost, Random Forest, SVM, KNN, LightGBM
+
+**Networking:** TCP/IP, VLANs, Routing & Switching
+
+## 🎓 Certifications & Training
+
+- Fortinet NSE 1 – Cybersecurity
+- Fortinet NSE 2 – Cybersecurity
+- Fortinet NSE 3 – Cybersecurity
+- AWS Academy Graduate – Cloud Security Builder
+- AWS Academy Graduate – Cloud Security Foundations
+
+## 💻 Academic Projects
+
+- **AI-Based Intrusion Detection System:** Machine learning models for detecting DDoS and brute-force attack traffic.
+- **Threat Intelligence & SOC:** SOC environment using Wazuh SIEM, Suricata IDS, and threat intelligence integrations.
+- **Ethical Hacking & Security Assessment:** Practical penetration testing and vulnerability assessment in a controlled lab.
+- **Secure Network Infrastructure:** Enterprise network design using VLAN segmentation, secure routing, and redundancy.
+
+## 📫 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/kawthar-sayed-5a5940453/)
+- Location: Bahrain
